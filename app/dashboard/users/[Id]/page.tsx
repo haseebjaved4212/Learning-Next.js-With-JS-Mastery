@@ -6,7 +6,7 @@ const usersDetails = async ({
   const { id } = await params;
   return (
     <div>
-      <h1>Showing Details for user #{id}</h1>
+      <h1 className="text-amber-50">Showing Details for user #{id}</h1>
     </div>
   );
 };
