@@ -1,17 +1,15 @@
-import Hello from "./components/hello"
-// import analytics from "./dashboard/analytics/page"
-
+import Hello from "./components/hello";
 
 const Home = () => {
-  console.log('Home Component')
+  console.log("Home Component");
   return (
-   <main>
-     <div className="text-3xl underline">
-    Welcome To Next Js With Js Mastery  
-    </div>
-    <Hello />
-   </main>
-  )
-}
+    <main>
+      <div className="text-3xl underline">
+        Welcome To Next Js With Js Mastery
+      </div>
+      <Hello />
+    </main>
+  );
+};
 
-export default Home
+export default Home;
